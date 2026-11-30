@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gemini Keyboard</string>
+    <string name="ime_name">Gemini Voice Keyboard</string>
+    <string name="subtype_persian">فارسی (Gemini)</string>
+    <string name="subtype_english">English (Gemini)</string>
+</resources>
